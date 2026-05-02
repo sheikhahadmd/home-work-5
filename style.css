@@ -1,0 +1,26 @@
+@font-face{
+	font-family:opensans-regular;
+	src: url(../font/open-sans/opensans-regular.ttf);
+
+}
+h1{
+	font-family: opensans-regular;
+	font-weight: 400;
+	font-size: 40px;
+	color: #242424;
+
+}
+@font-face{
+	font-family:opensans-bold;
+	src: url(../font/open-sans/opensans-bold.ttf);
+
+h2{
+	font-family: opensans-bold;
+	font-weight: 400;
+	font-size: 200px;
+	color: #242424;
+}
+
+p{
+	 font-family: "Roboto Condensed", sans-serif;
+}
